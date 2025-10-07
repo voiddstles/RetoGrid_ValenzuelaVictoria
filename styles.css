@@ -83,3 +83,13 @@ body {
 .aqua2 {
     background-color: var(--aqua2);
 }
+
+.RetoGrid > div {
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  color: white;
+  font-family: sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+}
