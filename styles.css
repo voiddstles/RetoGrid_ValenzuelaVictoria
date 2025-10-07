@@ -1,0 +1,85 @@
+:root {
+    --background: #b0e1f1;
+    --baby-blue: #b0e1f1;
+    --green: #4dab58;
+    --lime: #B5F44A;
+    --aqua: #52c3b4;
+    --blue: #3089d3;
+    --dark-blue: #2a0494;
+    --aqua2: #42b4a5;
+}
+
+body {
+    background-color: var(--background);
+}
+
+.grid {
+    display: grid;
+    width: 80%;
+    margin: auto;
+    grid-template-columns: 30% 30% 30%;
+    grid-template-rows: 20vh 20vh 20vh;
+    column-gap: 1em;
+    row-gap: 1em;
+}
+
+.RetoGrid{
+    display:grid;
+    grid-template-columns: 20% 20% 20% 20%;
+    grid-template-rows: 10vh 10vh 20vh 20vh 10vh;
+    height: 70vh;
+    column-gap: 1em;
+    row-gap: 1em;
+}
+
+.header{
+    grid-area: 1 / 1 / 2 / 4;
+}
+
+.nav{
+    grid-area: 2 / 1 / 3 / 4;
+}
+
+.aside{
+    grid-area: 3 / 1 / 5 / 1;
+}
+
+.content {
+    grid-area: 3 / 2 / 4 / 4;
+}
+
+.section {
+    grid-area: 4 / 2 / 4 / 4;
+}
+
+.footer {
+    grid-area: 5 / 1 / 6 / 4;
+}
+
+.lime {
+    background-color: var(--lime);
+}
+
+.baby-blue{
+    background-color: var(--baby-blue);
+}
+
+.green {
+    background-color: var(--green);
+}
+
+.blue {
+    background-color: var(--blue);
+}
+
+.dark-blue {
+    background-color: var(--dark-blue);
+}
+
+.aqua {
+    background-color: var(--aqua);
+}
+
+.aqua2 {
+    background-color: var(--aqua2);
+}
